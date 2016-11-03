@@ -2,7 +2,7 @@
 
 ## Benchmark and Algorithm
 
-When the array has elements from 1 to 1000000, a benchmark score by [bench.rb](https://github.com/kyoshidajp/find_num/blob/master/bench.rb) is the following.
+When the array has elements from 1 to 1000000, a benchmark score for each finding method by [bench.rb](https://github.com/kyoshidajp/find_num/blob/master/bench.rb) is the following.
 
 ```
                            user     system      total        real
@@ -12,7 +12,7 @@ find_by_each_compare   1.370000   0.070000   1.440000 (  1.514777)
 find_by_c              0.020000   0.010000   0.030000 (  0.013712)
 ```
 
-`find_by_subtraction` is a simple way. The sum of a picked up array subtract from the sum of an original array. However, all of the array elements need to be number in this way. I came up with this idea at first when I read the specification.
+`find_by_subtraction` is a simple way. The sum of a picked up array subtracts from the sum of an original array. However, all of the array elements need to be number in this way. I came up with this idea at first when I read the specification.
 
 `find_by_array_sub` is the most simple way by `Array#-`. But slow. I usually use this way, if array size is a few.
 
